@@ -1,0 +1,261 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3E39AF7A-D137-43F2-B755-4453C2D4A27D}|Application\\Application.csproj|c:\\users\\skynet\\source\\repos\\tournaments\\application\\eventcreateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E39AF7A-D137-43F2-B755-4453C2D4A27D}|Application\\Application.csproj|solutionrelative:application\\eventcreateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E39AF7A-D137-43F2-B755-4453C2D4A27D}|Application\\Application.csproj|c:\\users\\skynet\\source\\repos\\tournaments\\application\\dto\\createeventdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E39AF7A-D137-43F2-B755-4453C2D4A27D}|Application\\Application.csproj|solutionrelative:application\\dto\\createeventdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E39AF7A-D137-43F2-B755-4453C2D4A27D}|Application\\Application.csproj|c:\\users\\skynet\\source\\repos\\tournaments\\application\\abstractions\\ieventcreateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E39AF7A-D137-43F2-B755-4453C2D4A27D}|Application\\Application.csproj|solutionrelative:application\\abstractions\\ieventcreateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC925D28-08C2-4092-91B7-87BA9A9E4342}|Domain\\Domain.csproj|c:\\users\\skynet\\source\\repos\\tournaments\\domain\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC925D28-08C2-4092-91B7-87BA9A9E4342}|Domain\\Domain.csproj|solutionrelative:domain\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E39AF7A-D137-43F2-B755-4453C2D4A27D}|Application\\Application.csproj|c:\\users\\skynet\\source\\repos\\tournaments\\application\\dto\\eventqueryparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E39AF7A-D137-43F2-B755-4453C2D4A27D}|Application\\Application.csproj|solutionrelative:application\\dto\\eventqueryparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E39AF7A-D137-43F2-B755-4453C2D4A27D}|Application\\Application.csproj|c:\\users\\skynet\\source\\repos\\tournaments\\application\\dto\\eventsresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E39AF7A-D137-43F2-B755-4453C2D4A27D}|Application\\Application.csproj|solutionrelative:application\\dto\\eventsresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85027CF1-39DD-432A-A2EE-808097A45B00}|TournamentsApi\\TournamentsApi.csproj|c:\\users\\skynet\\source\\repos\\tournaments\\tournamentsapi\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85027CF1-39DD-432A-A2EE-808097A45B00}|TournamentsApi\\TournamentsApi.csproj|solutionrelative:tournamentsapi\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85027CF1-39DD-432A-A2EE-808097A45B00}|TournamentsApi\\TournamentsApi.csproj|c:\\users\\skynet\\source\\repos\\tournaments\\tournamentsapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85027CF1-39DD-432A-A2EE-808097A45B00}|TournamentsApi\\TournamentsApi.csproj|solutionrelative:tournamentsapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E39AF7A-D137-43F2-B755-4453C2D4A27D}|Application\\Application.csproj|c:\\users\\skynet\\source\\repos\\tournaments\\application\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E39AF7A-D137-43F2-B755-4453C2D4A27D}|Application\\Application.csproj|solutionrelative:application\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E39AF7A-D137-43F2-B755-4453C2D4A27D}|Application\\Application.csproj|c:\\users\\skynet\\source\\repos\\tournaments\\application\\eventstatuscalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E39AF7A-D137-43F2-B755-4453C2D4A27D}|Application\\Application.csproj|solutionrelative:application\\eventstatuscalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E39AF7A-D137-43F2-B755-4453C2D4A27D}|Application\\Application.csproj|c:\\users\\skynet\\source\\repos\\tournaments\\application\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E39AF7A-D137-43F2-B755-4453C2D4A27D}|Application\\Application.csproj|solutionrelative:application\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E39AF7A-D137-43F2-B755-4453C2D4A27D}|Application\\Application.csproj|c:\\users\\skynet\\source\\repos\\tournaments\\application\\abstractions\\ieventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E39AF7A-D137-43F2-B755-4453C2D4A27D}|Application\\Application.csproj|solutionrelative:application\\abstractions\\ieventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85027CF1-39DD-432A-A2EE-808097A45B00}|TournamentsApi\\TournamentsApi.csproj|c:\\users\\skynet\\source\\repos\\tournaments\\tournamentsapi\\controllers\\adminuserscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85027CF1-39DD-432A-A2EE-808097A45B00}|TournamentsApi\\TournamentsApi.csproj|solutionrelative:tournamentsapi\\controllers\\adminuserscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85027CF1-39DD-432A-A2EE-808097A45B00}|TournamentsApi\\TournamentsApi.csproj|c:\\users\\skynet\\source\\repos\\tournaments\\tournamentsapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85027CF1-39DD-432A-A2EE-808097A45B00}|TournamentsApi\\TournamentsApi.csproj|solutionrelative:tournamentsapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E39AF7A-D137-43F2-B755-4453C2D4A27D}|Application\\Application.csproj|c:\\users\\skynet\\source\\repos\\tournaments\\application\\abstractions\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E39AF7A-D137-43F2-B755-4453C2D4A27D}|Application\\Application.csproj|solutionrelative:application\\abstractions\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EventCreateService.cs",
+              "DocumentMoniker": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\Application\\EventCreateService.cs",
+              "RelativeDocumentMoniker": "Application\\EventCreateService.cs",
+              "ToolTip": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\Application\\EventCreateService.cs",
+              "RelativeToolTip": "Application\\EventCreateService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAuwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T21:15:37.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EventsController.cs",
+              "DocumentMoniker": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\TournamentsApi\\Controllers\\EventsController.cs",
+              "RelativeDocumentMoniker": "TournamentsApi\\Controllers\\EventsController.cs",
+              "ToolTip": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\TournamentsApi\\Controllers\\EventsController.cs",
+              "RelativeToolTip": "TournamentsApi\\Controllers\\EventsController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T21:00:12.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\TournamentsApi\\Program.cs",
+              "RelativeDocumentMoniker": "TournamentsApi\\Program.cs",
+              "ToolTip": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\TournamentsApi\\Program.cs",
+              "RelativeToolTip": "TournamentsApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T21:01:00.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IEventCreateService.cs",
+              "DocumentMoniker": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\Application\\Abstractions\\IEventCreateService.cs",
+              "RelativeDocumentMoniker": "Application\\Abstractions\\IEventCreateService.cs",
+              "ToolTip": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\Application\\Abstractions\\IEventCreateService.cs",
+              "RelativeToolTip": "Application\\Abstractions\\IEventCreateService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T21:14:38.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateEventDto.cs",
+              "DocumentMoniker": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\Application\\DTO\\CreateEventDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTO\\CreateEventDto.cs",
+              "ToolTip": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\Application\\DTO\\CreateEventDto.cs",
+              "RelativeToolTip": "Application\\DTO\\CreateEventDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T21:12:34.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Event.cs",
+              "DocumentMoniker": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\Domain\\Models\\Event.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Event.cs",
+              "ToolTip": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\Domain\\Models\\Event.cs",
+              "RelativeToolTip": "Domain\\Models\\Event.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T21:05:57.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EventService.cs",
+              "DocumentMoniker": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\Application\\EventService.cs",
+              "RelativeDocumentMoniker": "Application\\EventService.cs",
+              "ToolTip": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\Application\\EventService.cs",
+              "RelativeToolTip": "Application\\EventService.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowEAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T20:50:20.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IEventService.cs",
+              "DocumentMoniker": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\Application\\Abstractions\\IEventService.cs",
+              "RelativeDocumentMoniker": "Application\\Abstractions\\IEventService.cs",
+              "ToolTip": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\Application\\Abstractions\\IEventService.cs",
+              "RelativeToolTip": "Application\\Abstractions\\IEventService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T20:49:57.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EventsResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\Application\\DTO\\EventsResponseDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTO\\EventsResponseDto.cs",
+              "ToolTip": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\Application\\DTO\\EventsResponseDto.cs",
+              "RelativeToolTip": "Application\\DTO\\EventsResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T20:48:59.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EventQueryParameters.cs",
+              "DocumentMoniker": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\Application\\DTO\\EventQueryParameters.cs",
+              "RelativeDocumentMoniker": "Application\\DTO\\EventQueryParameters.cs",
+              "ToolTip": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\Application\\DTO\\EventQueryParameters.cs",
+              "RelativeToolTip": "Application\\DTO\\EventQueryParameters.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T20:48:24.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EventStatusCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\Application\\EventStatusCalculator.cs",
+              "RelativeDocumentMoniker": "Application\\EventStatusCalculator.cs",
+              "ToolTip": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\Application\\EventStatusCalculator.cs",
+              "RelativeToolTip": "Application\\EventStatusCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T20:54:13.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AdminUsersController.cs",
+              "DocumentMoniker": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\TournamentsApi\\Controllers\\AdminUsersController.cs",
+              "RelativeDocumentMoniker": "TournamentsApi\\Controllers\\AdminUsersController.cs",
+              "ToolTip": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\TournamentsApi\\Controllers\\AdminUsersController.cs",
+              "RelativeToolTip": "TournamentsApi\\Controllers\\AdminUsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T17:11:09.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\TournamentsApi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "TournamentsApi\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\TournamentsApi\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "TournamentsApi\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T17:08:29.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdminService.cs",
+              "DocumentMoniker": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\Application\\AdminService.cs",
+              "RelativeDocumentMoniker": "Application\\AdminService.cs",
+              "ToolTip": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\Application\\AdminService.cs",
+              "RelativeToolTip": "Application\\AdminService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAwDsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T17:07:51.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\Application\\Abstractions\\IUserService.cs",
+              "RelativeDocumentMoniker": "Application\\Abstractions\\IUserService.cs",
+              "ToolTip": "C:\\Users\\SKYNET\\source\\repos\\Tournaments\\Application\\Abstractions\\IUserService.cs",
+              "RelativeToolTip": "Application\\Abstractions\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T16:54:42.637Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
